@@ -1,0 +1,44 @@
+Species photographs from iNaturalist. Changes: resized and recompressed.
+
+adiantum-capillus-veneris.jpg: Adiantum capillus-veneris, Marios Thoma, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/291883749
+amphiprion-bicinctus.jpg: Amphiprion bicinctus, Grete Pasch, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/73230317
+anax-imperator.jpg: Anax imperator, Ludivine Lamare, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/121587163
+anemone-coronaria.jpg: Anemone coronaria, Kristof Zyskowski, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/22267827
+apis-mellifera.jpg: Apis mellifera, Albertus Horn, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/42785968
+avicennia-marina.jpg: Avicennia marina, Mark Clarke, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/247401679
+bubo-bubo.jpg: Bubo bubo, Susan Marley, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/90584037
+camelus-dromedarius.jpg: Camelus dromedarius, Jonathan Maitrot, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/256872565
+caracal-caracal.jpg: Caracal caracal, Christiaan Viljoen, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/67701843
+cedrus-libani.jpg: Cedrus libani, zebedeugalinha, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/319220338
+ceratonia-siliqua.jpg: Ceratonia siliqua, Duarte Frade, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/323301176
+chamaeleo-chamaeleon.jpg: Chamaeleo chamaeleon, Steffen Burkhardt, CC0 (https://creativecommons.org/publicdomain/zero/1.0/), https://www.inaturalist.org/observations/253179676
+chelonia-mydas.jpg: Chelonia mydas, Don Loarie, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/37190986
+ciconia-ciconia.jpg: Ciconia ciconia, SteveM4560, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/202678318
+cinnyris-osea.jpg: Cinnyris osea, Dr. Nasser Halaweh, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/18820595
+coccinella-septempunctata.jpg: Coccinella septempunctata, Cara Ennis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/332451178
+danaus-chrysippus.jpg: Danaus chrysippus, Cheongweei Gan, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/250564031
+dionaea-muscipula.jpg: Dionaea muscipula, Rosario Douglas, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/179262536
+dugong-dugon.jpg: Dugong dugon, Jean-Paul Boerekamps, CC0 (https://creativecommons.org/publicdomain/zero/1.0/), https://www.inaturalist.org/observations/100858668
+falco-cherrug.jpg: Falco cherrug, Сергей Неклюдов, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/228295876
+ficus-carica.jpg: Ficus carica, Claude Kolwelter, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/138617881
+funaria-hygrometrica.jpg: Funaria hygrometrica, zebedeugalinha, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/386111359
+gazella-gazella.jpg: Gazella gazella, Nachman bones, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/216093537
+helianthus-annuus.jpg: Helianthus annuus, Michelle W. （鍾偉瑋）, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/61287321
+hemidactylus-turcicus.jpg: Hemidactylus turcicus, Dr. Nasser Halaweh, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/12603066
+iris-nigricans.jpg: Iris nigricans, Santiago Martín-Bravo, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/64881261
+octopus-vulgaris.jpg: Octopus vulgaris, Yves Bas, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/183899201
+olea-europaea.jpg: Olea europaea, zebedeugalinha, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/328554982
+opuntia-ficus-indica.jpg: Opuntia ficus-indica, Zoltán Stekkelpak, CC0 (https://creativecommons.org/publicdomain/zero/1.0/), https://www.inaturalist.org/observations/261461072
+origanum-syriacum.jpg: Origanum syriacum, Nachman bones, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/256904642
+oryx-leucoryx.jpg: Oryx leucoryx, Brook, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/206200815
+papaver-umbonatum.jpg: Papaver umbonatum, Henrik Kibak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/110152769
+pelophylax-bedriagae.jpg: Pelophylax bedriagae, pavlaki1968, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/90772308
+phoenix-dactylifera.jpg: Phoenix dactylifera, Nachman bones, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/232354014
+pinus-halepensis.jpg: Pinus halepensis, dbmhartley, CC0 (https://creativecommons.org/publicdomain/zero/1.0/), https://www.inaturalist.org/observations/60332338
+punica-granatum.jpg: Punica granatum, zebedeugalinha, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/266985963
+quercus-coccifera.jpg: Quercus coccifera, Georg E, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/321615259
+salamandra-infraimmaculata.jpg: Salamandra infraimmaculata, Kseniia Marianna Prondzynska, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/116099616
+salvia-fruticosa.jpg: Salvia fruticosa, Lucas Christofides, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/231087245
+testudo-graeca.jpg: Testudo graeca, Joey Bom, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/248651814
+upupa-epops.jpg: Upupa epops, Diego González Dopico, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://www.inaturalist.org/observations/250060194
+vachellia-tortilis.jpg: Vachellia tortilis, Jean-Paul Boerekamps, CC0 (https://creativecommons.org/publicdomain/zero/1.0/), https://www.inaturalist.org/observations/342395364

@@ -1,0 +1,9 @@
+The .anat files and manifest.json in this folder are adapted from the works below and are
+distributed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+
+"BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan" (version 4.0 is offered under CC BY 4.0)
+"Z-Anatomy - The open source atlas of anatomy - CC-BY-SA 4.0" (added muscles, ligaments, lungs, glands), via github.com/nqwrc/3d-anatomy
+Human Reference Atlas 3D Reference Object Library, HuBMAP, VH_M_Heart v1.2, CC BY 4.0 (walls of the heart)
+
+Changes: selected, simplified, moved and reshaped to fit one body, recoloured, renamed and repacked.
+The non-commercial Kidney and Inner Ear models bundled with 3d-anatomy are NOT used here.

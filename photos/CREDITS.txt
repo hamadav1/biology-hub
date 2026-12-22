@@ -1,0 +1,303 @@
+Real anatomy photographs, from Wikimedia Commons.
+Each photo keeps its own licence; CC BY-SA photos must stay under the same licence when shared.
+
+heart-in-place.jpg, heart-in-place-s.jpg
+  Title: Heart dissection.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Source: https://commons.wikimedia.org/wiki/File:Heart_dissection.jpg
+  Changes: resized and recompressed
+
+great-vessels.jpg, great-vessels-s.jpg
+  Title: Heart, aorta and pulmonary artery.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Source: https://commons.wikimedia.org/wiki/File:Heart,_aorta_and_pulmonary_artery.jpg
+  Changes: resized and recompressed
+
+heart-and-lungs.jpg, heart-and-lungs-s.jpg
+  Title: Heart and lungs.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Source: https://commons.wikimedia.org/wiki/File:Heart_and_lungs.jpg
+  Changes: resized and recompressed
+
+coronary-arteries.jpg, coronary-arteries-s.jpg
+  Title: Coronary arteries 1.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Coronary_arteries_1.jpg
+  Changes: resized and recompressed
+
+mitral-valve.jpg, mitral-valve-s.jpg
+  Title: Mitral valve.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Source: https://commons.wikimedia.org/wiki/File:Mitral_valve.jpg
+  Changes: resized and recompressed
+
+aortic-valve.jpg, aortic-valve-s.jpg
+  Title: Aortic valves.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Aortic_valves.jpg
+  Changes: resized and recompressed
+
+papillary-muscles.jpg, papillary-muscles-s.jpg
+  Title: Slide16bek.JPG
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Slide16bek.JPG
+  Changes: resized and recompressed
+
+left-lung-segments.jpg, left-lung-segments-s.jpg
+  Title: Human left lung.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Human_left_lung.jpg
+  Changes: resized and recompressed
+
+larynx-front.jpg, larynx-front-s.jpg
+  Title: Larynx detailed.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Larynx_detailed.jpg
+  Changes: resized and recompressed
+
+portal-vein.jpg, portal-vein-s.jpg
+  Title: Abdominal cavity.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Abdominal_cavity.jpg
+  Changes: resized and recompressed
+
+liver-vessels.jpg, liver-vessels-s.jpg
+  Title: Liver 3.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Liver_3.jpg
+  Changes: resized and recompressed
+
+liver-below.jpg, liver-below-s.jpg
+  Title: Slide10CHA.JPG
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Slide10CHA.JPG
+  Changes: resized and recompressed
+
+pancreas-in-place.jpg, pancreas-in-place-s.jpg
+  Title: Pancreas in situ-ar.jpg
+  Author: Original: Anatomist90 Derivative: علاء
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Pancreas_in_situ-ar.jpg
+  Changes: resized and recompressed
+
+kidneys-vessels.jpg, kidneys-vessels-s.jpg
+  Title: Kidneys.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Kidneys.jpg
+  Changes: resized and recompressed
+
+kidney-section.jpg, kidney-section-s.jpg
+  Title: Slide1iii.JPG
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Slide1iii.JPG
+  Changes: resized and recompressed
+
+brain-side.jpg, brain-side-s.jpg
+  Title: Slide2HAN.JPG
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Slide2HAN.JPG
+  Changes: resized and recompressed
+
+brain-base.jpg, brain-base-s.jpg
+  Title: Slide2MIR.JPG
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Slide2MIR.JPG
+  Changes: resized and recompressed
+
+brain-inside.jpg, brain-inside-s.jpg
+  Title: Slide2GRE.JPG
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Slide2GRE.JPG
+  Changes: resized and recompressed
+
+brain-midline.jpg, brain-midline-s.jpg
+  Title: Human brain left midsagitttal view closeup description 2.JPG
+  Author: John A Beal, PhD Dep't. of Cellular Biology & Anatomy, Louisiana State University Health Sciences Center Shreveport
+  License: CC BY 2.5 (https://creativecommons.org/licenses/by/2.5/)
+  Source: https://commons.wikimedia.org/wiki/File:Human_brain_left_midsagitttal_view_closeup_description_2.JPG
+  Changes: resized and recompressed
+
+cerebellum-midbrain.jpg, cerebellum-midbrain-s.jpg
+  Title: Slide2BRA.JPG
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Slide2BRA.JPG
+  Changes: resized and recompressed
+
+skull-front.jpg, skull-front-s.jpg
+  Title: Slide2rome.JPG
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Slide2rome.JPG
+  Changes: resized and recompressed
+
+scapula-side.jpg, scapula-side-s.jpg
+  Title: Slide2DEN.JPG
+  Author: Anatomist90
+  License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source: https://commons.wikimedia.org/wiki/File:Slide2DEN.JPG
+  Changes: resized and recompressed
+
+femur-top.jpg, femur-top-s.jpg
+  Title: Slide16DEN.JPG
+  Author: Anatomist90
+  License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source: https://commons.wikimedia.org/wiki/File:Slide16DEN.JPG
+  Changes: resized and recompressed
+
+trapezius.jpg, trapezius-s.jpg
+  Title: Trapezius muscle.JPG
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Trapezius_muscle.JPG
+  Changes: resized and recompressed
+
+arm-front.jpg, arm-front-s.jpg
+  Title: Proximal part of the left biceps brachii muscle (human cadaver).jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Proximal_part_of_the_left_biceps_brachii_muscle_(human_cadaver).jpg
+  Changes: resized and recompressed
+
+elbow-joint.jpg, elbow-joint-s.jpg
+  Title: Elbow joint - deep dissection (anterior view, human cadaver).jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Elbow_joint_-_deep_dissection_(anterior_view,_human_cadaver).jpg
+  Changes: resized and recompressed
+
+hand-back.jpg, hand-back-s.jpg
+  Title: Dissection of the human hand - 01.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Dissection_of_the_human_hand_-_01.jpg
+  Changes: resized and recompressed
+
+side-muscles.jpg, side-muscles-s.jpg
+  Title: External abdominal oblique muscle.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:External_abdominal_oblique_muscle.jpg
+  Changes: resized and recompressed
+
+sciatic-nerve.jpg, sciatic-nerve-s.jpg
+  Title: Sciatic nerve1.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Sciatic_nerve1.jpg
+  Changes: resized and recompressed
+
+calf.jpg, calf-s.jpg
+  Title: Gastrocnemius muscle 3.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Gastrocnemius_muscle_3.jpg
+  Changes: resized and recompressed
+
+femoral-triangle.jpg, femoral-triangle-s.jpg
+  Title: Slide20LLLL.JPG
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Slide20LLLL.JPG
+  Changes: resized and recompressed
+
+knee-joint.jpg, knee-joint-s.jpg
+  Title: Slide2CAC.JPG
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Slide2CAC.JPG
+  Changes: resized and recompressed
+
+hip-joint.jpg, hip-joint-s.jpg
+  Title: Slide2DADA.JPG
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Slide2DADA.JPG
+  Changes: resized and recompressed
+
+foot-sole.jpg, foot-sole-s.jpg
+  Title: Slide1ABA.JPG
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Slide1ABA.JPG
+  Changes: resized and recompressed
+
+liver-top.jpg, liver-top-s.jpg
+  Title: Slide2UC.JPG
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Slide2UC.JPG
+  Changes: resized and recompressed
+
+cecum.jpg, cecum-s.jpg
+  Title: Cecum.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Cecum.jpg
+  Changes: resized and recompressed
+
+small-intestine.jpg, small-intestine-s.jpg
+  Title: Small intestine dissection.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Small_intestine_dissection.jpg
+  Changes: resized and recompressed
+
+greater-omentum.jpg, greater-omentum-s.jpg
+  Title: Greater omentum 2.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Source: https://commons.wikimedia.org/wiki/File:Greater_omentum_2.jpg
+  Changes: resized and recompressed
+
+larynx-inside.jpg, larynx-inside-s.jpg
+  Title: Endolarynx vocal folds.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Endolarynx_vocal_folds.jpg
+  Changes: resized and recompressed
+
+right-kidney.jpg, right-kidney-s.jpg
+  Title: Right kidney.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Right_kidney.jpg
+  Changes: resized and recompressed
+
+aorta-branches.jpg, aorta-branches-s.jpg
+  Title: Abdominal aorta 2.jpg
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Abdominal_aorta_2.jpg
+  Changes: resized and recompressed
+
+spinal-cord.jpg, spinal-cord-s.jpg
+  Title: Slide2fer.JPG
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Slide2fer.JPG
+  Changes: resized and recompressed
+
+lumbosacral.jpg, lumbosacral-s.jpg
+  Title: Slide1gt.JPG
+  Author: Anatomist90
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Slide1gt.JPG
+  Changes: resized and recompressed
