@@ -1,9 +1,15 @@
-The .anat files and manifest.json in this folder are adapted from the works below and are
-distributed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+The .anat files, female.field, manifest.json and manifest-f.json in this folder are adapted from the works
+below and are distributed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 
 "BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan" (version 4.0 is offered under CC BY 4.0)
 "Z-Anatomy - The open source atlas of anatomy - CC-BY-SA 4.0" (added muscles, ligaments, lungs, glands), via github.com/nqwrc/3d-anatomy
-Human Reference Atlas 3D Reference Object Library, HuBMAP, VH_M_Heart v1.2, CC BY 4.0 (walls of the heart)
+Human Reference Atlas 3D Reference Object Library, HuBMAP, CC BY 4.0:
+  VH_M_Heart v1.2 (walls of the heart)
+  Visible Human Female: uterus, ovaries, uterine tubes, urinary bladder, breast, and the shape of the pelvis
+MakeHuman base mesh and targets, CC0 (outer shape of the female body)
 
 Changes: selected, simplified, moved and reshaped to fit one body, recoloured, renamed and repacked.
+Female body: the muscles, vessels, nerves, other organs and the bones outside the pelvis are the male model
+resized to her body (female.field holds the displacement). They are not a scan of a woman. The vagina and the
+urethra are simplified shapes drawn for this site, and so is the long hair.
 The non-commercial Kidney and Inner Ear models bundled with 3d-anatomy are NOT used here.
