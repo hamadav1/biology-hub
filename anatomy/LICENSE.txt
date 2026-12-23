@@ -6,10 +6,13 @@ below and are distributed under CC BY-SA 4.0 (https://creativecommons.org/licens
 Human Reference Atlas 3D Reference Object Library, HuBMAP, CC BY 4.0:
   VH_M_Heart v1.2 (walls of the heart)
   Visible Human Female: uterus, ovaries, uterine tubes, urinary bladder, breast, and the shape of the pelvis
-MakeHuman base mesh and targets, CC0 (outer shape of the female body)
+MakeHuman (www.makehumancommunity.org), CC0: base mesh and targets (skin of both bodies), photographs of the skin,
+  hair (short02, ponytail01), eyebrows (eyebrow012, eyebrow001) and eyelashes (eyelashes01).
+  (C) 2020 Data Collection AB, Joel Palmius, Jonas Hauquier, released as CC0. skin-*.webp and hair-*.webp stay CC0.
 
 Changes: selected, simplified, moved and reshaped to fit one body, recoloured, renamed and repacked.
 Female body: the muscles, vessels, nerves, other organs and the bones outside the pelvis are the male model
 resized to her body (female.field holds the displacement). They are not a scan of a woman. The vagina and the
-urethra are simplified shapes drawn for this site, and so is the long hair.
+urethra are simplified shapes drawn for this site.
+The faces do not show real people: they are MakeHuman shapes fitted to the skull and eyes of the model.
 The non-commercial Kidney and Inner Ear models bundled with 3d-anatomy are NOT used here.
